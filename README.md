@@ -11,7 +11,7 @@ A Matrix-inspired Windows desktop experience with interactive digital rain, mini
 ![Flutter](https://img.shields.io/badge/Flutter-Desktop-02569B?style=for-the-badge&logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-FFI-0175C2?style=for-the-badge&logo=dart)
 
-[![Download pre-release](https://img.shields.io/badge/DOWNLOAD-v0.0.1%20%7C%20Windows%20x64-00A86B?style=for-the-badge&logo=github)](../../releases/download/v0.0.1/bHiVE_Matrix_Lock_Setup_v0.0.1.exe)
+[![Download pre-release](https://img.shields.io/badge/DOWNLOAD-v0.0.1%20%7C%20Windows%20x64-00A86B?style=for-the-badge&logo=github)](../../releases/download/v0.0.1/bHiVE_Matrix_Lock_Setup_v0.0.1.zip)
 
 [Release notes](../../releases/tag/v0.0.1) · [All releases](../../releases) · [Report an issue](../../issues)
 
