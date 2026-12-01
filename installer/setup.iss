@@ -1,5 +1,5 @@
 ﻿#define MyAppName "bHiVE Matrix Lock"
-#define MyAppVersion "0.3.3"
+#define MyAppVersion "0.0.1"
 #define MyAppPublisher "bHiVE"
 #define MyAppExeName "bhive_matrix_lock.exe"
 

@@ -1,9 +1,11 @@
 name: bhive_matrix_lock
 description: bHiVE Matrix Lock for Windows.
-publish_to: 'none'
-version: 0.3.3+6
+publish_to: "none"
+version: 0.0.1+1
+
 environment:
-  sdk: '>=3.5.0 <4.0.0'
+  sdk: ">=3.5.0 <4.0.0"
+
 dependencies:
   flutter:
     sdk: flutter
@@ -13,10 +15,12 @@ dependencies:
   path_provider: ^2.1.5
   cryptography: ^2.7.0
   tray_manager: ^0.3.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+
 flutter:
   uses-material-design: true
   assets:
