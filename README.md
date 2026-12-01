@@ -65,10 +65,10 @@ _Illustrative layout; actual rain streams are animated._
 
 **First public pre-release: v0.0.1 (Build 1)**
 
-[**Download bHiVE Matrix Lock for Windows (x64)**](../../releases/download/v0.0.1/bHiVE_Matrix_Lock_Setup_v0.0.1.exe)
+[**Download bHiVE Matrix Lock for Windows (x64)**](../../releases/download/v0.0.1/bHiVE_Matrix_Lock_Setup_v0.0.1.zip)
 
 1. Download the installer from the [v0.0.1 release page](../../releases/tag/v0.0.1).
-2. Run `bHiVE_Matrix_Lock_Setup_v0.0.1.exe` and follow the installation wizard.
+2. Run `bHiVE_Matrix_Lock_Setup_v0.0.1.zip` and follow the installation wizard.
 3. Launch **bHiVE Matrix Lock** from the Start menu or desktop shortcut, if selected.
 4. Create and confirm your four-digit application PIN. Press **Enter** to submit.
 5. Configure preferences and select **SAVE & RETURN**.
@@ -84,7 +84,7 @@ The installer includes Flutter application files and supporting DLLs. Flutter, D
 | Internet         | Not required after installation                          |
 | Installation     | Per-user installer; normally no administrator privileges |
 
-If the required C++ runtime is missing, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe). The current installer does not bundle this runtime.
+If the required C++ runtime is missing, install the [Microsoft Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.zip). The current installer does not bundle this runtime.
 
 ## 🎛️ Make it yours
 
@@ -177,7 +177,7 @@ If the automated `build_release.ps1` script is present in your checkout and Inno
 powershell -ExecutionPolicy Bypass -File .\build_release.ps1
 ```
 
-Expected installer: `dist/bHiVE_Matrix_Lock_Setup.exe`. Rename or copy it to `bHiVE_Matrix_Lock_Setup_v0.0.1.exe` before uploading it as the GitHub release asset.
+Expected installer: `dist/bHiVE_Matrix_Lock_Setup.zip`. Rename or copy it to `bHiVE_Matrix_Lock_Setup_v0.0.1.zip` before uploading it as the GitHub release asset.
 
 The current build script uses the per-user Inno Setup installation path; adjust it if your compiler is installed elsewhere.
 
